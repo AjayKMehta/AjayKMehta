@@ -2,7 +2,7 @@
 name: Update GitHub profile summary cards
 
 on:
-  schedule: # execute every 24 hours
+  schedule: # execute every 2 days
     - cron: 0 10 1/2 * *
   workflow_dispatch:
   push:
@@ -24,6 +24,7 @@ permissions: {}
 jobs:
   generate-profile-summary-cards:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     name: Generate profile summary cards
     permissions:
       contents: write
@@ -39,7 +40,7 @@ jobs:
           persist-credentials: true # Need for git push
       - id: generate-profile-summary-cards
         name: Generate profile summary cards
-        uses: vn7n24fzkq/github-profile-summary-cards@974577f1823715ca047e9976548634816a3a0264 # release
+        uses: vn7n24fzkq/github-profile-summary-cards@7022eb6bd48de38b092f54110a8ff8185f2ac4a1 # release
         env:
           GITHUB_TOKEN: ${{ secrets.ACTION_TOKEN }}
         with:

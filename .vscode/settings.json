@@ -1,10 +1,11 @@
 {
   "explorer.excludeGitIgnore": true,
   "files.exclude": {
-    "**/.DS_Store": true,
     "**/.git": true,
-    "**/.hg": true,
     "**/.svn": true,
+    "**/.hg": true,
+    "**/.jj": true,
+    "**/.DS_Store": true,
     "**/Thumbs.db": true
   },
   "fileVisibilityToggle.alsoToggleGitIgnoreExclusion": true,
@@ -40,6 +41,7 @@
     "titleBar.activeForeground": "#15202b",
     "titleBar.border": "#5edcff",
     "titleBar.inactiveBackground": "#5edcff99",
-    "titleBar.inactiveForeground": "#15202b99"
+    "titleBar.inactiveForeground": "#15202b99",
+    "statusBar.inactiveBackground": "#5edcff"
   }
 }

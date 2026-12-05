@@ -24,6 +24,7 @@ jobs:
   update-activity:
     name: Update GitHub activity
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       actions: read
       contents: write
@@ -39,9 +40,9 @@ jobs:
           persist-credentials: false
       - id: update-activity
         name: Update GitHub Activity
-        uses: TheDanniCraft/activity-log@130ff6ba97c30b2d272f27851db0a347b29472af # v1
+        uses: TheDanniCraft/activity-log@34a500415221496482fb881f8800c873537c6a1a # v0.0.18
         with:
-          GITHUB_USERNAME: ${{ github.actor }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.ACTION_TOKEN }}
           EVENT_LIMIT: 15
           HIDE_DETAILS_ON_PRIVATE_REPOS: true
