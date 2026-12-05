@@ -74,4 +74,5 @@ jobs:
           git add img/langs-*.svg
           git add img/stats-*.svg
           git commit -m "[skip ci] Update README cards" || exit 0
+          git pull --rebase origin master
           git push
