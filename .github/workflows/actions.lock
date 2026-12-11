@@ -21,6 +21,8 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'githubsecuritylab/actions-permissions@v1.0.2-beta9'
         - 'stats-organization/github-readme-stats-action@v2.1.1'
+    '.github/workflows/verify-lockfile.yml':
+        - 'actions/checkout@v7.0.1'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
