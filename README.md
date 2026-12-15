@@ -57,21 +57,21 @@
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🔎 Created PR #542 in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/pull/542#pullrequestreview-6320573073)
-2. 🚀 Committed to main in [AjayKMehta/quarto-blog](https://github.com/AjayKMehta/quarto-blog/commit/0d69cf841948599f6ba589328e20a796630eab34)
-3. 🚀 Committed to master in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/commit/bea88ccabd19f47ed2f3803670ce8d61f5c62d6c)
-4. 🚀 Committed to main in [AjayKMehta/template-dotnet](https://github.com/AjayKMehta/template-dotnet/commit/958f23a0dd77ab19ae2b230926ab532f1cb9794d)
-5. 🚀 Committed to master in [AjayKMehta/builderbuilder](https://github.com/AjayKMehta/builderbuilder/commit/9d81b66259ce75fb5787346e9f7dfa7bc26a91ec)
-6. 🚀 Committed to master in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/commit/9c3e227a86912577e59cd6332d0076015f0a0696)
-7. 🚀 Committed to master in [AjayKMehta/AjayKMehta](https://github.com/AjayKMehta/AjayKMehta/commit/b22a16180b91ef5b8ca7bb8046875f81788b5c2f)
-8. 🚀 Committed to master in [AjayKMehta/AjayKMehta](https://github.com/AjayKMehta/AjayKMehta/commit/db73b4fd79eec4c5784319b739dd9a307ca1a99c)
-9. 🚀 Committed to master in [AjayKMehta/builderbuilder](https://github.com/AjayKMehta/builderbuilder/commit/df1947e97a47f6e78816db7da51b420b39e2710e)
-10. 🚀 Committed to master in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/commit/be5ba5c89108067f6070b8a76f78bbcba3c756f1)
-11. ❌ Closed PR #366 in [AjayKMehta/builderbuilder](https://github.com/AjayKMehta/builderbuilder/pull/366)
-12. 🚀 Committed to master in [AjayKMehta/AjayKMehta](https://github.com/AjayKMehta/AjayKMehta/commit/5a1d3b3c4246cfa46834677723176994721ad58c)
-13. 🚀 Committed to master in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/commit/8b660e59a0b02c14183a6ec3497a8c4550881a41)
-14. 🚀 Committed to master in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/commit/8ee1be512c17d97f27904360a6887fe9c0569299)
-15. 🚀 Committed to master in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/commit/f7da3f2150fd9fe0743ccdbbdd4d73f553490eae)
+1. 🚀 Committed to main in [AjayKMehta/dotfiles](https://github.com/AjayKMehta/dotfiles/commit/16b19066a576bd70004a84c62d3fa01f5ee6f3ef)
+2. ❌ Closed PR #542 in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/pull/542)
+3. 🔎 Created PR #542 in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/pull/542#pullrequestreview-6320573073)
+4. 🚀 Committed to main in [AjayKMehta/quarto-blog](https://github.com/AjayKMehta/quarto-blog/commit/0d69cf841948599f6ba589328e20a796630eab34)
+5. 🚀 Committed to master in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/commit/bea88ccabd19f47ed2f3803670ce8d61f5c62d6c)
+6. 🚀 Committed to main in [AjayKMehta/template-dotnet](https://github.com/AjayKMehta/template-dotnet/commit/958f23a0dd77ab19ae2b230926ab532f1cb9794d)
+7. 🚀 Committed to master in [AjayKMehta/builderbuilder](https://github.com/AjayKMehta/builderbuilder/commit/9d81b66259ce75fb5787346e9f7dfa7bc26a91ec)
+8. 🚀 Committed to master in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/commit/9c3e227a86912577e59cd6332d0076015f0a0696)
+9. 🚀 Committed to master in [AjayKMehta/AjayKMehta](https://github.com/AjayKMehta/AjayKMehta/commit/b22a16180b91ef5b8ca7bb8046875f81788b5c2f)
+10. 🚀 Committed to master in [AjayKMehta/AjayKMehta](https://github.com/AjayKMehta/AjayKMehta/commit/db73b4fd79eec4c5784319b739dd9a307ca1a99c)
+11. 🚀 Committed to master in [AjayKMehta/builderbuilder](https://github.com/AjayKMehta/builderbuilder/commit/df1947e97a47f6e78816db7da51b420b39e2710e)
+12. 🚀 Committed to master in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/commit/be5ba5c89108067f6070b8a76f78bbcba3c756f1)
+13. ❌ Closed PR #366 in [AjayKMehta/builderbuilder](https://github.com/AjayKMehta/builderbuilder/pull/366)
+14. 🚀 Committed to master in [AjayKMehta/AjayKMehta](https://github.com/AjayKMehta/AjayKMehta/commit/5a1d3b3c4246cfa46834677723176994721ad58c)
+15. 🚀 Committed to master in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/commit/8b660e59a0b02c14183a6ec3497a8c4550881a41)
 <!--END_SECTION:activity-->
 
 > [!NOTE]
