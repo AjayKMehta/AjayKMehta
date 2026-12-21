@@ -57,21 +57,21 @@
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on issue #2441 in [dandavison/delta](https://github.com/dandavison/delta/issues/2441#issuecomment-7844386909)
-2. ❗ Opened issue #2442 in [dandavison/delta](https://github.com/dandavison/delta/issues/2442)
-3. ❗ Opened issue #2441 in [dandavison/delta](https://github.com/dandavison/delta/issues/2441)
-4. 🚀 Committed to main in [AjayKMehta/WSL](https://github.com/AjayKMehta/WSL/commit/83638fbdec307d0276a820ed1838792a3bc635b3)
-5. 🚀 Committed to main in [AjayKMehta/setup-machine](https://github.com/AjayKMehta/setup-machine/commit/210bb539b796a9c581687ff8467c3f2f6181f8a7)
-6. 🔎 Created PR #39 in [AjayKMehta/template-dotnet](https://github.com/AjayKMehta/template-dotnet/pull/39#pullrequestreview-6364360754)
-7. 🚀 Committed to main in [AjayKMehta/dotfiles](https://github.com/AjayKMehta/dotfiles/commit/16b19066a576bd70004a84c62d3fa01f5ee6f3ef)
-8. ❌ Closed PR #542 in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/pull/542)
-9. 🔎 Created PR #542 in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/pull/542#pullrequestreview-6320573073)
-10. 🚀 Committed to main in [AjayKMehta/quarto-blog](https://github.com/AjayKMehta/quarto-blog/commit/0d69cf841948599f6ba589328e20a796630eab34)
-11. 🚀 Committed to master in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/commit/bea88ccabd19f47ed2f3803670ce8d61f5c62d6c)
-12. 🚀 Committed to main in [AjayKMehta/template-dotnet](https://github.com/AjayKMehta/template-dotnet/commit/958f23a0dd77ab19ae2b230926ab532f1cb9794d)
-13. 🚀 Committed to master in [AjayKMehta/builderbuilder](https://github.com/AjayKMehta/builderbuilder/commit/9d81b66259ce75fb5787346e9f7dfa7bc26a91ec)
-14. 🚀 Committed to master in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/commit/9c3e227a86912577e59cd6332d0076015f0a0696)
-15. 🚀 Committed to master in [AjayKMehta/AjayKMehta](https://github.com/AjayKMehta/AjayKMehta/commit/b22a16180b91ef5b8ca7bb8046875f81788b5c2f)
+1. 🔎 Created PR #544 in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/pull/544#pullrequestreview-6434326126)
+2. 🚀 Committed to main in [AjayKMehta/lefthook](https://github.com/AjayKMehta/lefthook/commit/0910000ef3b6bb97559abd5c4abd0d10d401123e)
+3. 🚀 Committed to master in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/commit/f6ba3c982a9895227a521057117a567f1dac57af)
+4. 🚀 Committed to main in [AjayKMehta/lefthook](https://github.com/AjayKMehta/lefthook/commit/e54475f7251e0a15480c066de92ae250e7801361)
+5. 🚀 Committed to main in [AjayKMehta/setup-machine](https://github.com/AjayKMehta/setup-machine/commit/e5ff9de3503c9f59f33bac0b4e084b43070d9fa0)
+6. 🗣 Commented on issue #2441 in [dandavison/delta](https://github.com/dandavison/delta/issues/2441#issuecomment-7844386909)
+7. ❗ Opened issue #2442 in [dandavison/delta](https://github.com/dandavison/delta/issues/2442)
+8. ❗ Opened issue #2441 in [dandavison/delta](https://github.com/dandavison/delta/issues/2441)
+9. 🚀 Committed to main in [AjayKMehta/WSL](https://github.com/AjayKMehta/WSL/commit/83638fbdec307d0276a820ed1838792a3bc635b3)
+10. 🚀 Committed to main in [AjayKMehta/setup-machine](https://github.com/AjayKMehta/setup-machine/commit/210bb539b796a9c581687ff8467c3f2f6181f8a7)
+11. 🔎 Created PR #39 in [AjayKMehta/template-dotnet](https://github.com/AjayKMehta/template-dotnet/pull/39#pullrequestreview-6364360754)
+12. 🚀 Committed to main in [AjayKMehta/dotfiles](https://github.com/AjayKMehta/dotfiles/commit/16b19066a576bd70004a84c62d3fa01f5ee6f3ef)
+13. ❌ Closed PR #542 in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/pull/542)
+14. 🔎 Created PR #542 in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/pull/542#pullrequestreview-6320573073)
+15. 🚀 Committed to main in [AjayKMehta/quarto-blog](https://github.com/AjayKMehta/quarto-blog/commit/0d69cf841948599f6ba589328e20a796630eab34)
 <!--END_SECTION:activity-->
 
 > [!NOTE]
