@@ -11,7 +11,7 @@ workflows:
     '.github/workflows/update-activity.yml':
         - 'actions/checkout@v7.0.1'
         - 'githubsecuritylab/actions-permissions@v1.0.2-beta9'
-        - 'thedannicraft/activity-log@v0.0.18'
+        - 'thedannicraft/activity-log@v1'
     '.github/workflows/update-profile-summary-cards.yml':
         - 'actions/checkout@v7.0.1'
         - 'githubsecuritylab/actions-permissions@v1.0.2-beta9'
@@ -61,8 +61,8 @@ dependencies:
         uses:
             - 'actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1'
             - 'pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115'
-    'thedannicraft/activity-log@v0.0.18':
-        ref: 'v0.0.18'
+    'thedannicraft/activity-log@v1':
+        ref: 'v1'
         commit: 'sha1-34a500415221496482fb881f8800c873537c6a1a'
         owner_id: 66677362
         repo_id: 833710441
