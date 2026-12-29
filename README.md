@@ -57,21 +57,21 @@
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR #15 in [AjayKMehta/AjayKMehta](https://github.com/AjayKMehta/AjayKMehta/pull/15)
-2. 🚀 Committed to master in [AjayKMehta/PowerShellScripts](https://github.com/AjayKMehta/PowerShellScripts/commit/e6fe96016bafd5a4d1998da6a70af1b4eb1f7f5f)
-3. 🚀 Committed to master in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/commit/56e51c158fb53bcd1fa169aea788772f55987424)
-4. 🚀 Committed to master in [AjayKMehta/builderbuilder](https://github.com/AjayKMehta/builderbuilder/commit/4e6563529d8e32ca390c58bbc4070b370241c251)
-5. 🚀 Committed to main in [AjayKMehta/setup-machine](https://github.com/AjayKMehta/setup-machine/commit/bf1fe04bd7e9cb1a5d5d929e4b213d54e7731453)
-6. 🚀 Committed to master in [AjayKMehta/AjayKMehta](https://github.com/AjayKMehta/AjayKMehta/commit/ec63502484cc4721ad89c878c2210f0ffa83645a)
-7. 🚀 Committed to main in [AjayKMehta/setup-machine](https://github.com/AjayKMehta/setup-machine/commit/bd22f242384752b93b99df43328c48e7996fec0b)
-8. 🚀 Committed to main in [AjayKMehta/lefthook](https://github.com/AjayKMehta/lefthook/commit/31fcaf6730b517ed46092067368c3bdb3c93d3cb)
-9. 🚀 Committed to master in [AjayKMehta/builderbuilder](https://github.com/AjayKMehta/builderbuilder/commit/50c3cd9bec99400a50e3ea6c29354513f2dd0975)
-10. 🚀 Committed to master in [AjayKMehta/AjayKMehta](https://github.com/AjayKMehta/AjayKMehta/commit/b0c0b95f426555ceb3410eb5df3d828bb84e5feb)
-11. 🚀 Committed to main in [AjayKMehta/lefthook](https://github.com/AjayKMehta/lefthook/commit/0e1fcf0e2c738349f7911fcf85699f656eb00677)
-12. 🚀 Committed to master in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/commit/42d960f8b5fd51f3841abf6a22860ba9ae29d9a8)
-13. 🚀 Committed to master in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/commit/a803ebfd910c651c503e6068e43a764b87012e89)
-14. 🔎 Created PR #544 in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/pull/544#pullrequestreview-6434326126)
-15. 🚀 Committed to main in [AjayKMehta/lefthook](https://github.com/AjayKMehta/lefthook/commit/0910000ef3b6bb97559abd5c4abd0d10d401123e)
+1. 🚀 Committed to main in [AjayKMehta/dotfiles](https://github.com/AjayKMehta/dotfiles/commit/f7fa9f9450b05e43cd7311f03f8579030e9f60fd)
+2. 🚀 Committed to main in [AjayKMehta/WSL](https://github.com/AjayKMehta/WSL/commit/5c5b3fc58e6eeb13ac52ebc09038b60985c70297)
+3. ❌ Closed PR #15 in [AjayKMehta/AjayKMehta](https://github.com/AjayKMehta/AjayKMehta/pull/15)
+4. 🚀 Committed to master in [AjayKMehta/PowerShellScripts](https://github.com/AjayKMehta/PowerShellScripts/commit/e6fe96016bafd5a4d1998da6a70af1b4eb1f7f5f)
+5. 🚀 Committed to master in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/commit/56e51c158fb53bcd1fa169aea788772f55987424)
+6. 🚀 Committed to master in [AjayKMehta/builderbuilder](https://github.com/AjayKMehta/builderbuilder/commit/4e6563529d8e32ca390c58bbc4070b370241c251)
+7. 🚀 Committed to main in [AjayKMehta/setup-machine](https://github.com/AjayKMehta/setup-machine/commit/bf1fe04bd7e9cb1a5d5d929e4b213d54e7731453)
+8. 🚀 Committed to master in [AjayKMehta/AjayKMehta](https://github.com/AjayKMehta/AjayKMehta/commit/ec63502484cc4721ad89c878c2210f0ffa83645a)
+9. 🚀 Committed to main in [AjayKMehta/setup-machine](https://github.com/AjayKMehta/setup-machine/commit/bd22f242384752b93b99df43328c48e7996fec0b)
+10. 🚀 Committed to main in [AjayKMehta/lefthook](https://github.com/AjayKMehta/lefthook/commit/31fcaf6730b517ed46092067368c3bdb3c93d3cb)
+11. 🚀 Committed to master in [AjayKMehta/builderbuilder](https://github.com/AjayKMehta/builderbuilder/commit/50c3cd9bec99400a50e3ea6c29354513f2dd0975)
+12. 🚀 Committed to master in [AjayKMehta/AjayKMehta](https://github.com/AjayKMehta/AjayKMehta/commit/b0c0b95f426555ceb3410eb5df3d828bb84e5feb)
+13. 🚀 Committed to main in [AjayKMehta/lefthook](https://github.com/AjayKMehta/lefthook/commit/0e1fcf0e2c738349f7911fcf85699f656eb00677)
+14. 🚀 Committed to master in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/commit/42d960f8b5fd51f3841abf6a22860ba9ae29d9a8)
+15. 🚀 Committed to master in [AjayKMehta/Dappery](https://github.com/AjayKMehta/Dappery/commit/a803ebfd910c651c503e6068e43a764b87012e89)
 <!--END_SECTION:activity-->
 
 > [!NOTE]
